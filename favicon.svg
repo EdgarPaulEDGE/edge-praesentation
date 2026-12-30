@@ -1,16 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<!-- Favicon zum neuen Logo: der Ring mit der hellen Sichel rechts, wie Marke und Mauszeiger.
-     Nachgezeichnet, nicht verkleinert: Im Logo ist der Ring links, oben und unten hauchdünn und
-     verschwände bei 16 Pixeln. Hier ist er 4 von 64 Einheiten stark (bei 16 Pixeln genau einer),
-     die Sichel rechts 16. Die dunkle Scheibe dahinter hält den Ring auch auf hellen Tab-Leisten
-     lesbar und ist zugleich der Schatten des Lochs. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1186 1354">
+<!-- EDGE-Würfel als Favicon.
+     Nachgezeichnet, nicht kopiert: das Markenzeichen besteht aus hauchdünnen
+     gefüllten Konturen, die bei 16 Pixeln verschwinden. Hier sind dieselben
+     Kanten als gestrichene Linien angelegt, Strichstärke 64 Einheiten. Bei
+     echten 16 Pixeln stehen damit alle Kanten, bei 32 bleibt der Würfel so
+     schlank wie im Original. Die Eckpunkte sind aus edge-cube.svg gemessen
+     (Mittellinie zwischen Außen- und Innenkontur). -->
   <defs>
-    <linearGradient id="licht" x1="2" y1="32" x2="62" y2="32" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0096aa"/>
-      <stop offset=".55" stop-color="#00e2e2"/>
-      <stop offset="1" stop-color="#d6ffff"/>
+    <linearGradient id="ec" x1="0" y1="200" x2="1186" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8f7dff"/>
+      <stop offset=".5" stop-color="#3fb8f0"/>
+      <stop offset="1" stop-color="#96ffff"/>
     </linearGradient>
   </defs>
-  <circle cx="32" cy="32" r="32" fill="#030309"/>
-  <path fill="url(#licht)" fill-rule="evenodd" d="M32 2a30 30 0 1 1 0 60a30 30 0 1 1 0-60zM26 6a20 26 0 1 0 0 52a20 26 0 1 0 0-52z"/>
+  <g fill="none" stroke="url(#ec)" stroke-width="64" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M592 49 L1120 327 L1120 994 L592 1272 L64 994 L64 327 Z"/>
+    <path d="M592 619 L64 327 M592 619 L1120 327 M592 619 L592 1272"/>
+  </g>
 </svg>
